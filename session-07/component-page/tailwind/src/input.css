@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Your tokens from spec.md, section 3 → utilities (bg-…, text-…, rounded-…).
+   The SAME tokens as in css/style.css. Dark values: dark: utilities, or override the
+   variables in @media (prefers-color-scheme: dark) and explain your choice. */
+@theme {
+  /* --color-brand: #…; */
+}

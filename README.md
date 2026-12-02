@@ -33,6 +33,13 @@ git pull
 | 5 | `session-05/webword-board/` | Lab I bonus: the Webword board with Grid and Flexbox |
 | 6 | `session-06/styleguide-template.html` | Lab K: template for your project's style guide (example: `styleguide-example.html`) |
 | 6 | `session-06/tailwind-lab/` | Lab L: Tailwind CSS v4 (`npm install`, then `npm run dev`) |
+| 6 | `session-06/cafe-garden/` | optional challenge: your own Café Garden theme (only CSS, open `index.html?theme=mine`) |
+| 7 | `session-07/component-page/` | Specify it, build it with AI, explain it: spec template, prompt log, café content, `css/` + `tailwind/` (not graded) |
+| 8 | `session-08/events-lab/` | Lab N: filter the café events (write `filter.js`; local server needed) |
+| 8 | `session-08/form-lab/` | Lab O: accessible form validation (write `validate.js`) |
+| 9 | `session-09/events-fetch-lab/` | Labs P and Q: load events with `fetch`, then TypeScript (`npm install`, `npm run dev`) |
+| 10 | `session-10/astro-lab/` | Labs R and S: Astro layout, components, content collection (`npm install`, `npm run dev`) |
+| 11 | `session-11/astro-islands-lab/` | Measure it + Lab T: the event filter as a React island (`npm install`, `npm run dev`) |
 
 ## Related
 
